@@ -1,0 +1,31 @@
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  background: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.breadcrumbItem {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  color: #1976d2;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumbItem:hover {
+  background-color: #e3f2fd;
+}
+
+.breadcrumbSeparator {
+  color: #666;
+  font-size: 0.875rem;
+}
